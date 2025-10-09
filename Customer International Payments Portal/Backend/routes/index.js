@@ -8,6 +8,6 @@ const router = express.Router();
 //Add a base route
 router.use('/auth', authRoutes);
 router.use('/payments', paymentsRoute);
-router.use('users', userRoutes);
+router.use('/users', userRoutes);
 
 export default router;
